@@ -13,7 +13,7 @@ android
 # Médias / assets lourds
 photos
 assets
-icons
+/icons
 
 # Fichiers locaux
 .env*
